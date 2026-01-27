@@ -1,1 +1,1 @@
-Welcome to the MSc-Thesis wiki!
+# 🌎 Welcome to the Wiki!
