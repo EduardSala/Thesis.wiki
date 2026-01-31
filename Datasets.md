@@ -37,7 +37,7 @@ Lastly, all the mooring distancing more than 100 km have been selected so that s
 | 6200146* | 07/07/2014 | On-going | 2.1 | 57.2 | 234 | 100.23 | Ekofisk |
 | 6300110* | 19/05/2011 | On-going | 1.5 | 59.5 | 157 | 67.44 | Granefeltet |
 
-
+(* _those with the asterisk are the ones that do not deliver **wind speed data**_)
 ### **----> [IN-SITU DATASET](http://data.marine.copernicus.eu/product/INSITU_GLO_PHYBGCWAV_DISCRETE_MYNRT_013_030/description)**
 
 ---
