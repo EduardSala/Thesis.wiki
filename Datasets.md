@@ -16,12 +16,8 @@ Lastly, all the mooring distancing more than 100 km have been selected so that s
 <em>From left to right: all the 200+ mooring buoys have been filtered to 18.</em>
 </p>
 
-<p align="center">
-
-</p>
-
 | Platform | Start date | End date | Latitude | Longitude | Dcoast [km] | D. closest platf. [km] | Platform |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | Gullfaks-C | 01/01/2014 | On-going | 2.26 | 61.20 | 124 | 19.94 | Visundfeltet |
 | Oseberg-A | 05/01/2014 | On-going | 2.82 | 60.49 | 105 | 11.37 | Oseberg-SOR |
 | Oseberg-SOR | 02/06/2014 | On-going | 2.79 | 60.39 | 109 | 11.37 | Oseberg-A |
@@ -41,7 +37,7 @@ Lastly, all the mooring distancing more than 100 km have been selected so that s
 | 6200146* | 07/07/2014 | On-going | 2.1 | 57.2 | 234 | 100.23 | Ekofisk |
 | 6300110* | 19/05/2011 | On-going | 1.5 | 59.5 | 157 | 67.44 | Granefeltet |
 
-**----> [IN-SITU DATASET](http://data.marine.copernicus.eu/product/INSITU_GLO_PHYBGCWAV_DISCRETE_MYNRT_013_030/description)**
----
+
+### **----> [IN-SITU DATASET](http://data.marine.copernicus.eu/product/INSITU_GLO_PHYBGCWAV_DISCRETE_MYNRT_013_030/description)**
 
 ---
