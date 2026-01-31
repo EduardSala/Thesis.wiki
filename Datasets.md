@@ -43,3 +43,64 @@ Lastly, all the mooring distancing more than 100 km have been selected so that s
 ---
 
 ## 🛰️ Satellite altimetry data
+
+For the satellite data, the following dataset has been selected from the same provider as before, CMEMS. This product is based on NRT measurements with processing level L3 of significant wave height and wind speed. The following tables summarize the main information about the entire dataset and the temporal availability for each satellite mission. More details can be found on the product page in the Copernicus data store.
+
+### Description
+
+<div align="center">
+
+| | |
+| :--- | :--- |
+| **Full name** | Global Ocean L 3 Significant Wave Height From Nrt Satellite Measurements |
+| **Product ID** | WAVE_GLO_PHY_SWH_L3_NRT_014_001 |
+| **Variables** | Significant Wave Height and Wind Speed at 10-m |
+| **Spatial extent** | Global Ocean |
+| **Missions** | Sentinel-6A; Jason-3; Sentinel-3A; Sentinel-3B; SAR-AL/AltiKa; Cryosat2; CFOSAT; HaiYang-2B; HaiYang-2C, SWOT nadir |
+| **Spatial resolution** | Along-track ~ 7 km (full 1 Hz resolution) |
+| **Temporal resolution** | Instantaneous |
+
+</div>
+
+### Temporal availability
+
+<div align="center">
+
+| Satellite | Begin date | End date | Cross-over points* |
+| :---: | :---: | :---: | :---: |
+| Altika | 01/01/2021 | on-going | 2231 |
+| C2 | 01/01/2021 | on-going | 1920 |
+| Cfosat | 01/01/2021 | on-going | 2615 |
+| H2b | 01/01/2021 | on-going | 2142 |
+| H2c | 01/12/2022 | on-going | 1623 |
+| J3 | 01/01/2021 | on-going | 3407 |
+| S3a | 01/01/2021 | on-going | 2556 |
+| S3b | 01/01/2021 | on-going | 2757 |
+| S6a | 21/09/2021 | on-going | 2632 |
+| Swon | 01/08/2023 | on-going | 680 |
+<br>
+<em>Temporal availability of the different satellite missions. *Cross-over points have been calculated using a 50 km cross-radius.</em>
+
+</div>
+
+### **----> [ALTIMETRY DATASET](https://data.marine.copernicus.eu/product/WAVE_GLO_PHY_SWH_L3_NRT_014_001/description)**
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
