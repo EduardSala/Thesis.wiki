@@ -9,10 +9,39 @@ In the last two decades the number of platforms that deliver data such as wind s
 
 Lastly, all the mooring distancing more than 100 km have been selected so that satellite measurements when selected from more than a 50 km radius, are not influenced by noise near the coast. 
 
-**----> [IN-SITU DATASET](http://data.marine.copernicus.eu/product/INSITU_GLO_PHYBGCWAV_DISCRETE_MYNRT_013_030/description)**
-
 <p align="center">
+<img src="https://github.com/user-attachments/assets/cc9ffc5f-6da1-440c-ba7b-4b2e30f207dc" width="320">
 <img src="https://github.com/user-attachments/assets/13dfaf59-3a6a-4611-bdf2-fe338f8431e5" width="320">
 <br>
-<em>
+<em>From left to right: all the 200+ mooring buoys have been filtered to 18.</em>
 </p>
+
+<p align="center">
+
+</p>
+
+| Platform | Start date | End date | Latitude | Longitude | Dcoast [km] | D. closest platf. [km] | Platform |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Gullfaks-C | 01/01/2014 | On-going | 2.26 | 61.20 | 124 | 19.94 | Visundfeltet |
+| Oseberg-A | 05/01/2014 | On-going | 2.82 | 60.49 | 105 | 11.37 | Oseberg-SOR |
+| Oseberg-SOR | 02/06/2014 | On-going | 2.79 | 60.39 | 109 | 11.37 | Oseberg-A |
+| 6300112* | 19/05/2011 | On-going | 1.0 | 61.1 | 100 | 49 | Statfjord-A |
+| Snorre-A | 06/01/2014 | On-going | 2.14 | 61.44 | 131 | 9.20 | Snorre-B |
+| Snorre-B | 06/01/2014 | On-going | 2.20 | 61.52 | 129 | 9.20 | Snorre-A |
+| Statfjord-A | 01/01/1978 | On-going | 1.85 | 61.25 | 146 | 23.08 | Gullfaks-C |
+| Visundfeltet | 24/04/2014 | On-going | 2.43 | 61.36 | 115 | 18.11 | Snorre-A |
+| A122* | 06/07/2015 | On-going | 3.81 | 55.41 | 241 | 85.53 | F3platform |
+| F3platform* | 06/01/2014 | On-going | 4.72 | 54.85 | 164 | 85.53 | A122 |
+| J61* | 19/05/2011 | On-going | 2.95 | 53.81 | 142 | 69.01 | K13a3 |
+| K13a3* | 19/05/2011 | On-going | 3.22 | 53.21 | 101 | 69.01 | J61 |
+| Ekofisk | 11/01/1980 | On-going | 3.22 | 56.54 | 262 | 100.23 | 6200146 |
+| Sleipner-A | 01/01/2014 | On-going | 1.90 | 58.37 | 199 | 50.99 | 6200130 |
+| Granefeltet | 09/04/2014 | On-going | 2.48 | 59.16 | 135 | 67.44 | 6300110 |
+| 6200130* | 07/07/2014 | On-going | 1.3 | 58.7 | 190 | 50.99 | Sleipner-A |
+| 6200146* | 07/07/2014 | On-going | 2.1 | 57.2 | 234 | 100.23 | Ekofisk |
+| 6300110* | 19/05/2011 | On-going | 1.5 | 59.5 | 157 | 67.44 | Granefeltet |
+
+**----> [IN-SITU DATASET](http://data.marine.copernicus.eu/product/INSITU_GLO_PHYBGCWAV_DISCRETE_MYNRT_013_030/description)**
+---
+
+---
