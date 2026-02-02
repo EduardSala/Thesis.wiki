@@ -56,7 +56,7 @@ To be precise, all the platform data has been downloaded from the [In-situ TAC D
 
 For the satellite data, the following dataset has been selected from the same provider as before, CMEMS. This product is based on NRT measurements with processing level L3 of significant wave height and wind speed. The following tables summarize the main information about the entire dataset and the temporal availability for each satellite mission. More details can be found on the product page in the Copernicus data store.
 
-### Description
+### 📝 Description
 
 <div align="center">
 
@@ -72,7 +72,7 @@ For the satellite data, the following dataset has been selected from the same pr
 
 </div>
 
-### Temporal availability
+### 🕓 Temporal availability
 
 <div align="center">
 
