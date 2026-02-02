@@ -40,6 +40,16 @@ Lastly, all the mooring distancing more than 100 km have been selected so that s
 (* _those with the asterisk are the ones that do not deliver **wind speed data**_)
 ### **----> [IN-SITU DATASET](http://data.marine.copernicus.eu/product/INSITU_GLO_PHYBGCWAV_DISCRETE_MYNRT_013_030/description)**
 
+To be precise, all the platform data has been downloaded from the [In-situ TAC Dashboard](https://marineinsitu.eu/dashboard/), where the GUI made it possible to access data in easier way.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/a835adbb-de20-4b8a-bc15-e6b33d1ba050" width="1020">
+<br>
+<em>In-situ TAC Dashboard.</em>
+</p>
+
+
+
 ---
 
 ## 🛰️ Satellite altimetry data
